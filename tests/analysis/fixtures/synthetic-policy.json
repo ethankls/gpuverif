@@ -1,0 +1,10 @@
+{
+  "version": "synthetic-policy-v1",
+  "source": "Demonstration only; no contractual criterion",
+  "applicable_class": "NVIDIA GTX 1660 Ti",
+  "criteria": [
+    {"metric": "memory_copy.bandwidth", "unit": "GB/s", "operator": ">=", "max_regression": 0.1}
+  ],
+  "minimum_samples": 3,
+  "require_telemetry": false
+}

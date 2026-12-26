@@ -1,0 +1,17 @@
+{
+  "fixture_kind": "synthetic",
+  "schema_version": "1.0",
+  "device": "",
+  "benchmark": "memory_copy",
+  "unit": "GB/s",
+  "samples": [],
+  "validated": false,
+  "provenance": "unavailable",
+  "execution_status": "unsupported",
+  "errors": ["Synthetic fixture: CUDA backend is unavailable"],
+  "run_id": "native-unavailable-synthetic-fixture",
+  "started_at_utc": "2026-01-01T00:00:00Z",
+  "elapsed_seconds": 0.01,
+  "benchmark_version": "0.1.0",
+  "native_details": {"fixture_kind": "synthetic", "status": "unsupported"}
+}
