@@ -1,0 +1,17 @@
+{
+  "fixture_kind": "synthetic",
+  "schema_version": "1.0",
+  "device": "NVIDIA GTX 1660 Ti",
+  "benchmark": "memory_copy",
+  "unit": "GB/s",
+  "samples": [241.2, 243.8, 242.1],
+  "validated": true,
+  "provenance": "synthetic",
+  "execution_status": "completed",
+  "errors": [],
+  "run_id": "native-completed-synthetic-fixture",
+  "started_at_utc": "2026-01-01T00:00:00Z",
+  "elapsed_seconds": 0.1,
+  "benchmark_version": "0.1.0",
+  "native_details": {"fixture_kind": "synthetic", "status": "completed"}
+}

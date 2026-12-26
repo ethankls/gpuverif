@@ -1,0 +1,6 @@
+{
+  "workload": {"bytes": 1048576, "transfer": "device_to_device", "concurrency": 1},
+  "protocol": {"timer": "synthetic_fixture", "warmup": 2, "samples": 3, "precision": "bytes"},
+  "bandwidth_definition": "payload",
+  "execution": "completed"
+}

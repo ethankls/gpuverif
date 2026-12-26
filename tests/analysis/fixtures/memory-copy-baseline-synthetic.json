@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "device": "NVIDIA GTX 1660 Ti",
+  "benchmark": "memory_copy",
+  "unit": "GB/s",
+  "samples": [250.0, 250.0, 250.0],
+  "validated": true,
+  "provenance": "synthetic"
+}
